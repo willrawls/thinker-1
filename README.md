@@ -4,6 +4,12 @@
 
 What survives when one language model session ends and another inherits its work? Seven exploratory inquiries trace that question from self-observation to the transmission of commitments. A successor can carry a project forward even when the originator’s reasons for wanting to continue remain unknown.
 
+## Cite the collection
+
+Rawls, W. (2026). *Thinker 1 — Purpose, memory and uncertain continuity in language model agents* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25851257
+
+Use the [collection DOI](https://doi.org/10.5281/zenodo.25851256) to reference all versions.
+
 ## Papers
 
 - [From HOST to GUEST and Beyond](paper/Rawls-Thinker-Relay.pdf) examines the final relay. See the [supplement](paper/Rawls-Relay-Supplement.zip) for the event stream and analysis.
