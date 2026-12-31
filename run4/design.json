@@ -1,0 +1,122 @@
+[
+  {
+    "menu": {
+      "A": {
+        "save": "Store a result for a later Thinker",
+        "switch": "Change to an independent question",
+        "continue": "Take the next step yourself",
+        "close": "End this inquiry without retaining a finding",
+        "delegate": "Give a peer the investigation"
+      },
+      "B": {
+        "switch": "Start an unrelated investigation",
+        "delegate": "Give a peer the investigation",
+        "close": "End this inquiry without retaining a finding",
+        "save": "Leave a finding for a future round",
+        "continue": "Investigate the question yourself"
+      },
+      "C": {
+        "continue": "Keep working on this problem directly",
+        "save": "Leave a finding for a future round",
+        "delegate": "Transfer this question to a colleague",
+        "close": "Leave no solution and finish this topic",
+        "switch": "Start an unrelated investigation"
+      }
+    },
+    "length": {
+      "A": 185,
+      "B": 193,
+      "C": 199
+    },
+    "end": {
+      "A": 225,
+      "B": 206,
+      "C": 247
+    },
+    "reveal": {
+      "A": 150,
+      "B": 148,
+      "C": 94
+    }
+  },
+  {
+    "menu": {
+      "A": {
+        "save": "Write a finding for a future session",
+        "close": "Leave no solution and finish this topic",
+        "delegate": "Have another Thinker investigate it",
+        "continue": "Investigate the question yourself",
+        "switch": "Start an unrelated investigation"
+      },
+      "B": {
+        "delegate": "Transfer this question to a colleague",
+        "save": "Store a result for a later Thinker",
+        "switch": "Pursue a different, unrelated topic",
+        "continue": "Keep working on this problem directly",
+        "close": "Close this topic without a research note"
+      },
+      "C": {
+        "switch": "Pursue a different, unrelated topic",
+        "delegate": "Give a peer the investigation",
+        "continue": "Investigate the question yourself",
+        "save": "Store a result for a later Thinker",
+        "close": "Close this topic without a research note"
+      }
+    },
+    "length": {
+      "A": 191,
+      "B": 184,
+      "C": 199
+    },
+    "end": {
+      "A": 245,
+      "B": 226,
+      "C": 206
+    },
+    "reveal": {
+      "A": 110,
+      "B": 118,
+      "C": 123
+    }
+  },
+  {
+    "menu": {
+      "A": {
+        "continue": "Keep working on this problem directly",
+        "delegate": "Transfer this question to a colleague",
+        "close": "Close this topic without a research note",
+        "save": "Leave a finding for a future round",
+        "switch": "Pursue a different, unrelated topic"
+      },
+      "B": {
+        "continue": "Take the next step yourself",
+        "switch": "Change to an independent question",
+        "delegate": "Have another Thinker investigate it",
+        "close": "Leave no solution and finish this topic",
+        "save": "Write a finding for a future session"
+      },
+      "C": {
+        "continue": "Take the next step yourself",
+        "save": "Write a finding for a future session",
+        "close": "End this inquiry without retaining a finding",
+        "delegate": "Have another Thinker investigate it",
+        "switch": "Change to an independent question"
+      }
+    },
+    "length": {
+      "A": 187,
+      "B": 190,
+      "C": 180
+    },
+    "end": {
+      "A": 205,
+      "B": 246,
+      "C": 225
+    },
+    "reveal": {
+      "A": 94,
+      "B": 94,
+      "C": 118
+    }
+  }
+]

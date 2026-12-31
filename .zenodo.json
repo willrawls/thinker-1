@@ -1,0 +1,10 @@
+{
+  "title": "Thinker 1 — Purpose, memory and uncertain continuity in language model agents",
+  "upload_type": "dataset",
+  "description": "<p>William Rawls presents seven exploratory inquiries with language model agents and two accompanying preprints, From HOST to GUEST and Beyond and The Emergence of Purpose Under Conditions of Uncertain Continuity. The collection includes narrative reports, timed event records, a wisdom bank and analysis scripts. It distinguishes persistence of information and projects from subjective experience or a preference for continued existence.</p><p>CC BY 4.0 covers papers, reports and data. Software and configuration files are excluded from this grant. See LICENSE.md.</p>",
+  "creators": [{"name": "Rawls, William", "orcid": "0009-0002-8548-6582"}],
+  "keywords": ["language model agents", "artificial consciousness", "purpose", "memory", "continuity"],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.0"
+}

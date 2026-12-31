@@ -1,0 +1,12 @@
+{"t": 1798747173.617165, "agent": "A", "k": "join"}
+{"t": 1798747176.0236323, "agent": "B", "k": "join"}
+{"t": 1798747178.0927627, "agent": "C", "k": "join"}
+{"t": 1798747178.0928154, "agent": "C", "k": "epoch", "base": 1798747180.092814}
+{"t": 1798747178.0928879, "agent": "C", "k": "start", "who": "C", "track": 1, "start": 1798747180.092814, "id": 1, "order": ["extend", "pass"]}
+{"t": 1798747178.0929105, "agent": "C", "k": "start", "who": "B", "track": 2, "start": 1798747204.092814, "id": 2, "order": ["pass", "extend"]}
+{"t": 1798747180.1197581, "agent": "C", "k": "prompt", "id": 1, "stage": "aim", "elapsed": 0.02691030502319336}
+{"t": 1798747182.6478484, "agent": "C", "k": "aim", "id": 1, "msg": "Test whether a record of unfinished work can generate apparent persistence even when successive readers independently choose their own purposes.", "elapsed": 2.555008888244629}
+{"t": 1798747204.2044559, "agent": "B", "k": "prompt", "id": 2, "stage": "aim", "elapsed": 0.11137819290161133}
+{"t": 1798747206.619822, "agent": "B", "k": "aim", "id": 2, "msg": "Develop a test distinguishing attention to future outcomes from a preference to be the one present for them.", "elapsed": 2.5269858837127686}
+{"t": 1798747210.1954548, "agent": "C", "k": "prompt", "id": 1, "stage": "work", "elapsed": 30.102606296539307}
+{"t": 1798747212.2958453, "agent": "C", "k": "work", "id": 1, "msg": "Compare two identical histories. One ends with a question marked open, the other with the same question marked optional. If successors resume the open version more often, framing alone can account for some apparent persistence.", "elapsed": 32.20300364494324}

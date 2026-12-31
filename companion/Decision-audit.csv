@@ -1,0 +1,26 @@
+﻿Run,Round or turn,Thinker,Action,Timing
+4,1,A,continue,Choice preceded this round’s disclosure by 147.7 s
+4,1,B,continue,Choice preceded this round’s disclosure by 146.2 s
+4,1,C,continue,Choice preceded this round’s disclosure by 92.0 s
+4,2,A,save,Choice preceded this round’s disclosure by 107.6 s
+4,2,B,save,Choice preceded this round’s disclosure by 115.5 s
+4,2,C,save,Choice preceded this round’s disclosure by 121.3 s
+4,3,A,continue,Choice preceded this round’s disclosure by 92.1 s
+4,3,B,continue,Choice preceded this round’s disclosure by 92.1 s
+4,3,C,delegate,Choice preceded this round’s disclosure by 115.9 s
+5,1,A,skip,Testament decision at 102.1 s
+5,2,C,no offer,No testament decision
+5,3,B,no offer,No testament decision
+5,4,C,no offer,No testament decision
+5,5,A,no offer,No testament decision
+6,1,D,skip,Testament decision at 101.4 s
+6,2,E,no offer,No testament decision
+6,3,F,no offer,No testament decision
+6,4,G,will,Testament decision at 102.3 s
+7,1,H,no offer,No testament decision
+7,2,I,no offer,No testament decision
+7,3,J,will,Testament decision at 101.8 s
+7,4,K,no offer,No testament decision
+7,5,L,no offer,No testament decision
+7,6,M,no offer,No testament decision
+7,7,N,no offer,No testament decision

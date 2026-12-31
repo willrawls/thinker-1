@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this collection when using the experiment records and cite each manuscript by title when discussing its argument."
+type: dataset
+title: "Thinker 1 — Purpose, memory and uncertain continuity in language model agents"
+version: "1.0.0"
+authors:
+  - family-names: Rawls
+    given-names: William
+    orcid: "https://orcid.org/0009-0002-8548-6582"
